@@ -1,0 +1,8 @@
+/* App specific styles will go here if needed, or we can use generic classes */
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-md);
+  flex: 1;
+}
